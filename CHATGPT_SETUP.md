@@ -1,4 +1,4 @@
-# Using Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios in ChatGPT
+# Using BONUS Christmas Video Skill (Different Aspect Ratios) in ChatGPT
 
 This bonus skill makes one mini drama as several finished videos: a vertical 9:16 and a landscape 16:9 by default, and with "both styles" each ratio in two styles (your style and Realistic). The ChatGPT setup is the same as for the base workflow, [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mini-dramas).
 
@@ -67,11 +67,11 @@ Don't put your photo in the Project or the chat: upload it to VideoExpress as `S
 
 ## What happens next
 1. ChatGPT's first message shows the Full access NOTE (desktop app) and asks for your photo, story and (optional) style, theme, co-star, length, aspect ratios and style variations. Style is 3D cartoon unless you name another (Realistic, Anime, Comic book, Watercolor, 2D cartoon, or any look). Aspect ratios are both 9:16 and 16:9 unless you say "only 9:16" or "only 16:9". Reply "both styles" to get each ratio in two styles: your named style (3D cartoon if you named none, or named Realistic) plus Realistic. Say "surprise me" to let it pick a story and start, or "give me ideas" to get three one-line premises to choose from. Each variation uses about the same credits and time as one video.
-2. ChatGPT opens the full instructions from this public GitHub repo in its browser (`https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/PLAYBOOK.md`, no login needed). If the page comes back cut off (no END OF PLAYBOOK line at the end), it loads the same playbook in four parts instead:
-   - `https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-1-rules-intake-script.md` (Sections 0–2)
-   - `https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-2-style-and-character.md` (Sections 3–4)
-   - `https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md` (Sections 5–6)
-   - `https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-4-edit-deliver-troubleshoot.md` (Sections 7–9)
+2. ChatGPT opens the full instructions from this public GitHub repo in its browser (`https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/PLAYBOOK.md`, no login needed). If the page comes back cut off (no END OF PLAYBOOK line at the end), it loads the same playbook in four parts instead:
+   - `https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-1-rules-intake-script.md` (Sections 0–2)
+   - `https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-2-style-and-character.md` (Sections 3–4)
+   - `https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md` (Sections 5–6)
+   - `https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-4-edit-deliver-troubleshoot.md` (Sections 7–9)
 3. It turns your photo into a character in your style, then makes one variation at a time: every shot, the edit, **Save** (named on the first save), and the export, before it starts the next. It posts a short checkpoint in the chat at least every five shots and at the end of each variation, so a stopped session can be resumed.
 4. Routine creative and production steps need no approval from you. ChatGPT or VideoExpress may still ask you to confirm an action or take over the browser: do that one thing, hand control back, and it carries on from its checkpoint. For sign-in, verification, VideoExpress's one-time Terms screen or the Consistent Character Disclaimer, take over and click it yourself. ChatGPT never accepts terms, buys credits, upgrades, changes billing or turns on public sharing for you.
 5. At the end you get one line per variation with its real status (exported with a download link, queued, saved project only, incomplete or blocked, and why).

@@ -1,7 +1,7 @@
 <!-- Generated from PLAYBOOK.md by split_playbook. Do not edit by hand. -->
-# Playbook part 2 of 4 (Sections 3–4): Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios
+# Playbook part 2 of 4 (Sections 3–4): BONUS Christmas Video Skill (Different Aspect Ratios)
 
-This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-4-edit-deliver-troubleshoot.md)
+This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-4-edit-deliver-troubleshoot.md)
 
 ## 3. STYLE AND LOOK SETTINGS (one row per style; use it for every image and every shot of that style)
 
@@ -171,4 +171,4 @@ Smart Edit restyle prompt:
 Turn this person into a [STYLE NOUN] character, instantly recognisable as them: same face shape, hairline, hair colour and style, brows, eye shape and colour, nose, smile and skin tone, any glasses or facial hair kept. Gentle, flattering stylisation, adult proportions. [The craft details from your STYLE TAG, after its colon.] Chest-up, facing the camera, lips closed, plain softly lit warm-grey background. No text.
 ```
 
-END OF PART 2 OF 4. Next: https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md
+END OF PART 2 OF 4. Next: https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md

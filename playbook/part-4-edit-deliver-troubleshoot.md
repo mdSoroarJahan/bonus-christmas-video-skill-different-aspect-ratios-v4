@@ -1,7 +1,7 @@
 <!-- Generated from PLAYBOOK.md by split_playbook. Do not edit by hand. -->
-# Playbook part 4 of 4 (Sections 7–9): Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios
+# Playbook part 4 of 4 (Sections 7–9): BONUS Christmas Video Skill (Different Aspect Ratios)
 
-This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-4-edit-deliver-troubleshoot.md)
+This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/mdSoroarJahan/bonus-christmas-video-skill-different-aspect-ratios-v4/main/playbook/part-4-edit-deliver-troubleshoot.md)
 
 ## 7. ASSEMBLE, CUT THE DEAD AIR, EXPORT (one project per variation)
 
@@ -159,4 +159,4 @@ VideoExpress hosts files for up to 50 days. Report only what you actually saw on
 
 Your goal is every requested variation (9:16 and 16:9 by default, in one or both styles) finished, saved as its own project and exported, fast-paced with no dead air. Plans, audits and reports are not the goal.
 
-END OF PLAYBOOK — Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios — v1.2.0-rc1 — Sections 0–9 complete.
+END OF PLAYBOOK — BONUS Christmas Video Skill (Different Aspect Ratios) — v1.2.0-rc1 — Sections 0–9 complete.

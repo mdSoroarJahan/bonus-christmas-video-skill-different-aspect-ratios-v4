@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository is a **prompt package**: **Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios**. It makes one mini drama from the user's photo as several finished VideoExpress videos (9:16 and 16:9 by default, optionally in two styles: the user's style and Realistic). It contains no software.
+This repository is a **prompt package**: **BONUS Christmas Video Skill (Different Aspect Ratios)**. It makes one mini drama from the user's photo as several finished VideoExpress videos (9:16 and 16:9 by default, optionally in two styles: the user's style and Realistic). It contains no software.
 
 ## What to do
 1. Read `PLAYBOOK.md` (the full instructions) and follow it exactly, starting at **Section 1 (Intake)**. Its last line is the END OF PLAYBOOK marker; if you can't see it, read the four part files in `playbook/` instead.
