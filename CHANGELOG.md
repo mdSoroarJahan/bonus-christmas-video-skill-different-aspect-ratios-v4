@@ -1,3 +1,7 @@
+# VideoExpress 4.0 update (v1.2.0-rc1)
+
+Updated video-prompt guidance for image-to-video while retaining the original image prompts, photo-to-character process, story, voice method and aspect-ratio variations. This adaptation has not been validated through a complete v4 production. Older interface instructions and examples should be checked against the current app.
+
 # Changelog
 
 ## 1.1.0 (2026-12-18): ChatGPT compatibility
@@ -46,7 +50,7 @@ Also still to confirm: the points under the base workflow's own "Not yet verifie
 
 Forked from [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mini-dramas) 2.0.0. Everything in the base workflow stays (photo → character, style table, Christmas default theme, prompt-designed voices, fast pacing, dead-air trim, no preflight, no approval stops) except the changes below.
 
-- **New repo and name:** product **Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios**, agent persona **Christmas Mini Drama Producer (Multiple Aspect Ratios)**, repo `ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios`, skill `skills/christmas-mini-dramas-multiple-aspect-ratios/`, community slug `bonus-skill-christmas-mini-dramas-multiple-aspect-ratios`.
+- **New repo and name:** product **Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios**, agent persona **Christmas Mini Drama Producer (Multiple Aspect Ratios)**, repo `mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4`, skill `skills/christmas-mini-dramas-multiple-aspect-ratios/`, community slug `bonus-skill-christmas-mini-dramas-multiple-aspect-ratios`.
 - **One story, several finished videos ("variations").** Each variation is its own set of shots, its own saved VideoExpress project and its own export.
 - **Two new optional intake lines** after Length: **Aspect ratios** (default: both 9:16 and 16:9; or "only 9:16" / "only 16:9") and **Style variations** ("both styles" = 3D cartoon and Realistic; default one style). The intake says plainly that 2 variations use about 2× the credits and time, and 4 use about 4×. The optional fill-in lines in `SYSTEM_PROMPT.md` gain `Aspect ratios:` and `Style variations:`.
 - **Variation codes:** A = 9:16 primary style, B = 16:9 primary style, C = 9:16 second style, D = 16:9 second style. 1, 2 or 4 variations, built in order A → B → C → D. With "both styles" the pair is 3D cartoon + Realistic (a named non-Realistic style + Realistic if the user named one).

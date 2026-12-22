@@ -1,4 +1,6 @@
-# Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios (v1.1.0)
+> **VideoExpress 4.0 update:** Video prompts now follow the selected opening image and describe action in present tense. The original image-prompt style and variation method are retained. A complete v4 production has not been verified; check older interface instructions against the current app.
+
+# Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios (v1.2.0-rc1)
 
 **One photo, one story, and you get back the same Christmas mini drama as a vertical 9:16 video for TikTok, Reels and Shorts and a landscape 16:9 video for YouTube and TV.**
 
@@ -89,7 +91,7 @@ Each variation is generated separately, so **2 variations use about 2× the cred
 |---|---|
 | [SYSTEM_PROMPT.md](SYSTEM_PROMPT.md) | **The prompt to paste** into a chat. Loads PLAYBOOK.md from GitHub |
 | [PLAYBOOK.md](PLAYBOOK.md) | **The full instructions** the AI reads from GitHub (or from a Project source). Its last line is the END OF PLAYBOOK marker |
-| `playbook/` part files | The same playbook in four parts, for when the full page comes back cut off: [part 1](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-1-rules-intake-script.md) (Sections 0–2), [part 2](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-2-style-and-character.md) (3–4), [part 3](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md) (5–6), [part 4](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md) (7–9) |
+| `playbook/` part files | The same playbook in four parts, for when the full page comes back cut off: [part 1](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-1-rules-intake-script.md) (Sections 0–2), [part 2](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-2-style-and-character.md) (3–4), [part 3](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md) (5–6), [part 4](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-4-edit-deliver-troubleshoot.md) (7–9) |
 | [CHATGPT_SETUP.md](CHATGPT_SETUP.md) | **ChatGPT:** the four routes (desktop built-in browser, cloud browser, Project, Codex), the Full access setting, the Project loader and where each prompt goes |
 | [PROMPT_COMPACT.md](PROMPT_COMPACT.md) | About 16,700 characters: a backup reference file next to PLAYBOOK.md in a Project, or a paste when GitHub is unreachable. Too long for Custom Instructions, and not guaranteed to fit Project instructions |
 | [skills/christmas-mini-dramas-multiple-aspect-ratios/](skills/christmas-mini-dramas-multiple-aspect-ratios/) | Agent Skill version with the VideoExpress UI map, the pacing and trim guide and the look and voice guide |
@@ -107,4 +109,4 @@ Add [PLAYBOOK.md](PLAYBOOK.md) as a Project file (source) and put the short load
 - Exports stay in **My Videos** for up to 50 days.
 - Your photo and your character stay in your own VideoExpress Media Library (**My AI Images**), ready for your next drama. Nothing is ever shared to the public gallery, and voices are never cloned.
 
-See [CHANGELOG.md](CHANGELOG.md) for what changed in v1.1.0.
+See [CHANGELOG.md](CHANGELOG.md) for what changed in v1.2.0-rc1.

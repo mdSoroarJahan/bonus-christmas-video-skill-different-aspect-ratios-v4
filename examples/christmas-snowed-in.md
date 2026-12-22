@@ -1,6 +1,8 @@
+> **Video-prompt update:** These examples preserve the original story and image prompts. Adapt their video prompts to the current v4 guidance in PLAYBOOK.md, including the selected opening frame and flowing present-tense action.
+
 # Snowed In (Anime, Christmas, 30 s)
 
-A complete worked example built to `PLAYBOOK.md` v1.1.0 in the **Anime** style row, to show how a non-default style changes the settings and the fixed texts. It uses Section 2b premise 3 (**Snowed In**) with a STAR and a CO-STAR made from two photos and one animal sidekick. The two people are invented for this example; their "photos" are described in words below and are not real photos.
+A complete worked example built to `PLAYBOOK.md` v1.2.0-rc1 in the **Anime** style row, to show how a non-default style changes the settings and the fixed texts. It uses Section 2b premise 3 (**Snowed In**) with a STAR and a CO-STAR made from two photos and one animal sidekick. The two people are invented for this example; their "photos" are described in words below and are not real photos.
 
 **Premise.** Christmas Eve, snowed in at the family cabin. MAYA wants out, and her grumpy older brother OWEN won't even talk to her. **Hook:** "The door won't open. Neither will you." **Twist (S07):** the soaking-wet mittens and the snow-caked shovel were Owen's: he has been secretly shovelling Maya's path to her car every morning. **Button:** their snowman collapses on cue, onto BISCUIT the beagle.
 
@@ -42,7 +44,7 @@ Cosy Christmas world: twinkling warm fairy lights, a decorated tree, soft fallin
 
 **Photo 2, `COSTAR - photo` (imagined, described in words):** A front-facing head-and-shoulders phone photo, taken outdoors on an overcast day, of a man in his early 40s: square jaw, short sandy-brown hair receding at the temples, a short ginger-brown beard, grey-blue eyes behind rectangular dark-framed glasses, freckles across the nose, fair skin, a navy hoodie. The user says he is her older brother and agreed to be in the video.
 
-Route A for both: **Create with AI** → **Stylize Character** → select the photo → **Style: Anime** → **Create Image** → likeness check (one retry) → **Save Image** → **Close**. Then build each anchor in **Create Video From Prompt** (Section 4b): **Vertical 9:16**, **Image Type: 2D**, then **Use Creative mode** ON, **Use Consistent Character** ON with the stylized image in **Reference Photo** and **Reference Photo 2** empty, then paste the anchor prompt (it uses the UPPER-BODY Bible line), **Create Image**, pick one of the two results at the top of the dialog (✓), check it is chest-up with no legs or feet (if neither is, check the full prompt is still in the box and regenerate once), **Save Image**. Do not click Create Video.
+Route A for both: **Create with AI** → **Stylize Character** → select the photo → **Style: Anime** → **Create Image** → likeness check (one retry) → **Save Image** → **Close**. Then build each anchor in **Create Video From Prompt** (Section 4b): **Vertical 9:16**, **Image Type: 2D**, then **Use Creative mode** ON, **Use Consistent Character** ON with the stylized image in **Reference Photo** and **Reference Photo 2** empty, then paste the anchor prompt (it uses the UPPER-BODY Bible line), **Create Image**, inspect and select the new image results at the top of the dialog (✓), check it is chest-up with no legs or feet (if neither is, check the full prompt is still in the box and regenerate once), **Save Image**. Do not click Create Video.
 
 **Anchor prompt, MAYA** (Reference Photo = MAYA's Anime stylized image):
 ```

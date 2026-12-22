@@ -1,3 +1,5 @@
+> **Video-prompt update:** These examples preserve the original story and image prompts. Adapt their video prompts to the current v4 guidance in PLAYBOOK.md, including the selected opening frame and flowing present-tense action.
+
 # The Wrong Gift — 3D cartoon, Christmas, 45 s
 
 > Jess dives to stop Nana Rose opening the lumpy sweater she knitted herself, fibs that it's the dog's present, and gets exposed, until Nana pulls out a matching lumpy sweater she spent even longer on. Meanwhile the dog has quietly unwrapped the expensive gift.

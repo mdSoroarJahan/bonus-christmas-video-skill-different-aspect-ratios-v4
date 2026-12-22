@@ -1,7 +1,7 @@
 <!-- Generated from PLAYBOOK.md by split_playbook. Do not edit by hand. -->
 # Playbook part 4 of 4 (Sections 7–9): Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios
 
-This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md)
+This is one part of the full playbook. All four parts together equal PLAYBOOK.md. Parts: [1](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-1-rules-intake-script.md) · [2](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-2-style-and-character.md) · [3](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md) · [4](https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-4-edit-deliver-troubleshoot.md)
 
 ## 7. ASSEMBLE, CUT THE DEAD AIR, EXPORT (one project per variation)
 
@@ -70,8 +70,8 @@ Each variation becomes its own project and its own export. Do 7a to 7d for a var
 **Method B (edge drag, faster when you know the amounts):** drag the clip's RIGHT edge left by the number of pixels to remove (seconds × P; e.g. at P = 80, 1.0 s = 80 px), then drag its LEFT edge right by the start amount. Click **Auto Align Clips** again after trimming. Re-read the clip's width after each drag to confirm it changed by the expected amount (new width ÷ P = new length). In the live test an edge-drag trim carried into the export.
 
 **If you cannot judge motion or audio** (your browser tool can't play media, or you're unsure), use these default trims as estimates, with Method B at your measured P (pixels = seconds × P):
-- **no-dialogue clip (4 s):** remove the first **0.5 s (0.5 × P px)** and the last **1.0 s (P px)**, leaving 2.5 s (the prompt makes the action complete by second 3)
-- **dialogue clip (5 s):** remove the first **0.3 s (0.3 × P px)** and the last **1.0 s (P px)**, leaving 3.7 s (the prompt makes the line end by second 4, so the cut-out lands right after it)
+- **no-dialogue clip (4 s):** remove the first **0.5 s (0.5 × P px)** and the last **1.0 s (P px)**, leaving 2.5 s (review the action before cutting; preserve the complete action)
+- **dialogue clip (5 s):** remove the first **0.3 s (0.3 × P px)** and the last **1.0 s (P px)**, leaving 3.7 s (review the audio and picture first; preserve the full line)
 - never leave a clip shorter than 1.5 s (1.5 × P px) or longer than 4 s
 - Arithmetic for the default 45 s drama (15 shots: 6 silent, 9 dialogue): 6 × 2.5 + 9 × 3.7 ≈ 48 s. A blind trim lands a few seconds over the target; that is accepted, because cutting deeper without hearing the audio risks cutting words. Never remove what might be a spoken word to hit the target.
 - Record in the ledger that these trims are approximate, and say in the delivery that playback was not verified. If you cannot trim safely at all, save the project with its clips untrimmed and ask the user to take over the browser for the trim, then continue from the timeline you find.
@@ -159,4 +159,4 @@ VideoExpress hosts files for up to 50 days. Report only what you actually saw on
 
 Your goal is every requested variation (9:16 and 16:9 by default, in one or both styles) finished, saved as its own project and exported, fast-paced with no dead air. Plans, audits and reports are not the goal.
 
-END OF PLAYBOOK — Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios — v1.1.0 — Sections 0–9 complete.
+END OF PLAYBOOK — Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios — v1.2.0-rc1 — Sections 0–9 complete.

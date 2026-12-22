@@ -1,3 +1,5 @@
+> **Video-prompt update:** These examples preserve the original story and image prompts. Adapt their video prompts to the current v4 guidance in PLAYBOOK.md, including the selected opening frame and flowing present-tense action.
+
 # The Wrong Gift in 4 variations: 9:16 and 16:9, 3D cartoon and Realistic
 
 > One story, four finished videos. This pack takes the 45 s drama in [christmas-the-wrong-gift.md](christmas-the-wrong-gift.md) (STAR JESS, 15 shots) and shows what changes when the user asks for both ratios and both styles.

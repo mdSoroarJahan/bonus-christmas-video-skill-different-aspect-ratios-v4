@@ -1,17 +1,17 @@
-# Putting v1.1.0 on GitHub
+# Putting v1.2.0-rc1 on GitHub
 
-Repo: https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios
+Repo: https://github.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4
 
 The repo exists in the `ai-playbooks` organization and is **public**, so the short prompt can load `PLAYBOOK.md` from the raw link without a login:
-`https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/PLAYBOOK.md`
+`https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/PLAYBOOK.md`
 
-This is **Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios** v1.1.0 (ChatGPT compatibility), a fork of [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mini-dramas) 2.0.0 that makes one story as a 9:16 and a 16:9 video (and, with "both styles", in your style and Realistic). v1.0.0 was the first release. v1.1.0 also carries the corrections from the live test run of 2026-12-18 (see `CHANGELOG.md`, "Corrected from the live test"); after uploading, paste the updated code block from `docs/community-entry.md` into the community page too.
+This is **Bonus Skill - Christmas Mini Dramas - Multiple Aspect Ratios** v1.2.0-rc1 (ChatGPT compatibility), a fork of [Christmas Mini Dramas](https://github.com/ai-playbooks/christmas-mini-dramas) 2.0.0 that makes one story as a 9:16 and a 16:9 video (and, with "both styles", in your style and Realistic). v1.0.0 was the first release. v1.2.0-rc1 also carries the corrections from the live test run of 2026-12-18 (see `CHANGELOG.md`, "Corrected from the live test"); after uploading, paste the updated code block from `docs/community-entry.md` into the community page too.
 
 The playbook is also published in four parts, for agents whose browser cuts the full page off. They must be online at these raw links (the `playbook/` folder on `main`):
-- `https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-1-rules-intake-script.md`
-- `https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-2-style-and-character.md`
-- `https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-3-shots-and-prompts.md`
-- `https://raw.githubusercontent.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios/main/playbook/part-4-edit-deliver-troubleshoot.md`
+- `https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-1-rules-intake-script.md`
+- `https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-2-style-and-character.md`
+- `https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-3-shots-and-prompts.md`
+- `https://raw.githubusercontent.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4/main/playbook/part-4-edit-deliver-troubleshoot.md`
 
 After every change to `PLAYBOOK.md`, regenerate the four parts so they match it, and upload them in the same commit.
 
@@ -61,11 +61,11 @@ Upload **everything inside the `bonus-skill-christmas-mini-dramas-multiple-aspec
 
 ## (b) Option 1: GitHub website (no terminal)
 
-1. Open https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios.
+1. Open https://github.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4.
 2. Click **Add file → Upload files** (on an empty repo: **uploading an existing file**). Drag in everything from the folder: the files *and* the `assets`, `docs`, `examples`, `playbook` and `skills` folders. GitHub keeps the folder structure and replaces files that already exist.
-3. Commit message: `v1.1.0: ChatGPT compatibility`. Click **Commit changes**.
+3. Commit message: `v1.2.0-rc1: ChatGPT compatibility`. Click **Commit changes**.
 4. Check the tree on GitHub against section (a), and open the four part links above to check they load.
-5. **Tag:** **Releases → Draft a new release → Choose a tag →** type `v1.1.0` → **Create new tag** → title `v1.1.0` → **Publish release**.
+5. **Tag:** **Releases → Draft a new release → Choose a tag →** type `v1.2.0-rc1` → **Create new tag** → title `v1.2.0-rc1` → **Publish release**.
 
 `.gitignore` starts with a dot and may be hidden in Finder. Press **Cmd+Shift+.** to show it before dragging.
 
@@ -73,14 +73,14 @@ Upload **everything inside the `bonus-skill-christmas-mini-dramas-multiple-aspec
 
 Run these one at a time from inside the folder.
 
-v1.0.0 is already on GitHub, so for this update the simplest way is to clone the repo (`git clone https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios.git`), copy the new files over the clone's files, and start at `git add -A` from inside the clone (skip `git init`, `git remote add` and `git branch -M main`). The full list below is for an empty repo.
+v1.0.0 is already on GitHub, so for this update the simplest way is to clone the repo (`git clone https://github.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4.git`), copy the new files over the clone's files, and start at `git add -A` from inside the clone (skip `git init`, `git remote add` and `git branch -M main`). The full list below is for an empty repo.
 
 ```bash
 git init
 ```
 
 ```bash
-git remote add origin https://github.com/ai-playbooks/bonus-skill-christmas-mini-dramas-multiple-aspect-ratios.git
+git remote add origin https://github.com/mdSoroarJahan/christmas-mini-dramas-multiple-aspect-ratios-v4.git
 ```
 
 ```bash
@@ -94,7 +94,7 @@ git status
 Check that no photo of a real person is listed, then commit:
 
 ```bash
-git commit -m "v1.1.0: ChatGPT compatibility"
+git commit -m "v1.2.0-rc1: ChatGPT compatibility"
 ```
 
 ```bash
@@ -108,11 +108,11 @@ git push -u origin main
 Tag the release:
 
 ```bash
-git tag -a v1.1.0 -m "v1.1.0: ChatGPT compatibility"
+git tag -a v1.2.0-rc1 -m "v1.2.0-rc1: ChatGPT compatibility"
 ```
 
 ```bash
-git push origin v1.1.0
+git push origin v1.2.0-rc1
 ```
 
 If the folder is already a git repository, skip `git init`, and skip `git remote add` if `git remote -v` already shows the URL above. If the push is rejected because the GitHub repo already has commits (for example a starter README), use Option 1 instead, or ask whoever manages the repo to merge.
